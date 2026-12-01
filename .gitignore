@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.pytest_cache/
+data/*.bin
+benchmarks/*.json
